@@ -1,6 +1,6 @@
 # Maintainer: Reza Jahanbakhshi <reza.jahanbakhshi at gmail dot com>
 
-pkgname=alsa-ucm-conf-git
+pkgname=alsa-ucm-conf-odin2
 pkgbasename="${pkgname%-git}"
 pkgver=1.2.9.628.d42e1d1.d41d8cd
 pkgrel=1
@@ -10,7 +10,7 @@ conflicts=("${pkgbasename}")
 arch=(any)
 url="https://alsa-project.org/"
 license=(BSD)
-source=("${pkgbasename}::git+https://github.com/alsa-project/alsa-ucm-conf.git#branch=master")
+source=("${pkgbasename}::git+https://github.com/edk2-porting/alsa-ucm-conf.git#branch=master")
 sha512sums=('SKIP')
 b2sums=('SKIP')
 
