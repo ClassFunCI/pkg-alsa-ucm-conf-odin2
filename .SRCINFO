@@ -1,4 +1,4 @@
-pkgbase = alsa-ucm-conf-git
+pkgbase = alsa-ucm-conf-odin2
 	pkgdesc = ALSA Use Case Manager configuration (and topologies), git version
 	pkgver = 1.2.9.628.d42e1d1.d41d8cd
 	pkgrel = 1
@@ -7,8 +7,8 @@ pkgbase = alsa-ucm-conf-git
 	license = BSD
 	provides = alsa-ucm-conf
 	conflicts = alsa-ucm-conf
-	source = alsa-ucm-conf::git+https://github.com/alsa-project/alsa-ucm-conf.git#branch=master
+	source = alsa-ucm-conf::git+https://github.com/edk2-porting/alsa-ucm-conf.git#branch=master
 	sha512sums = SKIP
 	b2sums = SKIP
 
-pkgname = alsa-ucm-conf-git
+pkgname = alsa-ucm-conf-odin2
