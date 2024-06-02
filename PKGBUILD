@@ -2,8 +2,8 @@
 
 pkgname=alsa-ucm-conf-odin2
 pkgbasename="${pkgname%-git}"
-pkgver=1.2.9.628.d42e1d1.d41d8cd
-pkgrel=3
+pkgver=1.2.9.628.802792a.d41d8cd
+pkgrel=4
 pkgdesc="ALSA Use Case Manager configuration (and topologies), for AYN Odin 2"
 provides=("alsa-ucm-conf")
 conflicts=("alsa-ucm-conf")

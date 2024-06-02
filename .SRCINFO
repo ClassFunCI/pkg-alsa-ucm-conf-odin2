@@ -1,7 +1,7 @@
 pkgbase = alsa-ucm-conf-odin2
 	pkgdesc = ALSA Use Case Manager configuration (and topologies), for AYN Odin 2
-	pkgver = 1.2.9.628.d42e1d1.d41d8cd
-	pkgrel = 3
+	pkgver = 1.2.9.628.802792a.d41d8cd
+	pkgrel = 4
 	url = https://alsa-project.org/
 	arch = any
 	license = BSD
