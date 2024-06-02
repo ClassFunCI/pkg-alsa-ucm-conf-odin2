@@ -1,13 +1,13 @@
 pkgbase = alsa-ucm-conf-odin2
-	pkgdesc = ALSA Use Case Manager configuration (and topologies), git version
+	pkgdesc = ALSA Use Case Manager configuration (and topologies), for AYN Odin 2
 	pkgver = 1.2.9.628.d42e1d1.d41d8cd
-	pkgrel = 1
+	pkgrel = 3
 	url = https://alsa-project.org/
 	arch = any
 	license = BSD
 	provides = alsa-ucm-conf
 	conflicts = alsa-ucm-conf
-	source = alsa-ucm-conf::git+https://github.com/edk2-porting/alsa-ucm-conf.git#branch=master
+	source = alsa-ucm-conf-odin2::git+https://github.com/edk2-porting/alsa-ucm-conf.git#branch=master
 	sha512sums = SKIP
 	b2sums = SKIP
 
