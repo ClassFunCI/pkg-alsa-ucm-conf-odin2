@@ -3,7 +3,7 @@
 pkgname=alsa-ucm-conf-odin2
 pkgbasename="${pkgname%-git}"
 pkgver=1.2.9.628.d42e1d1.d41d8cd
-pkgrel=1
+pkgrel=2
 pkgdesc="ALSA Use Case Manager configuration (and topologies), git version"
 provides=("${pkgbasename}")
 conflicts=("${pkgbasename}")
